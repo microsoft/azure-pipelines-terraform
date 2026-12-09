@@ -5,7 +5,6 @@ import tasks = require('azure-pipelines-task-lib/task');
 import path = require('path');
 import { v4 as uuidV4 } from 'uuid';
 const fs = require('fs');
-const del = require('del');
 
 export abstract class BaseTerraformCommandHandler {
     providerName: string;
