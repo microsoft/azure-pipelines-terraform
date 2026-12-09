@@ -16,6 +16,7 @@
     "Minor": "279",
     "Patch": "0"
   },
+  "minimumAgentVersion": "4.248.0",
   "instanceNameFormat": "ms-resource:loc.instanceNameFormat",
   "inputs": [
     {
@@ -28,11 +29,10 @@
     }
   ],
   "execution": {
-    "Node10": {
+    "Node20_1": {
       "target": "src/index.js"
-    },"Node16": {
-      "target": "src/index.js"
-    },"Node20_1": {
+    },
+    "Node24": {
       "target": "src/index.js"
     }
   },
