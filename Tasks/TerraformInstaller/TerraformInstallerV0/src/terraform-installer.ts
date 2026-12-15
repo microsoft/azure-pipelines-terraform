@@ -128,7 +128,7 @@ function getTerraformDownloadUrl(version: string): string {
             architecture = "amd64";
             break;
         
-        case "x32":
+        case "ia32":
             architecture = "386";
             break;
 

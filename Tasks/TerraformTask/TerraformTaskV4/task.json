@@ -17,15 +17,13 @@
         "Minor": "279",
         "Patch": "1"
     },
+    "minimumAgentVersion": "4.248.0",
     "instanceNameFormat": "Terraform : $(provider)",
     "execution": {
-        "Node10": {
-            "target": "src/index.js"
-        },
-        "Node16": {
-            "target": "src/index.js"
-        },
         "Node20_1": {
+            "target": "src/index.js"
+        },
+        "Node24": {
             "target": "src/index.js"
         }
     },
