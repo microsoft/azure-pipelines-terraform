@@ -36,6 +36,9 @@
         },
         "Node20_1": {
             "target": "src/index.js"
+        },
+        "Node24": {
+            "target": "src/index.js"
         }
     },
     "outputVariables": [
