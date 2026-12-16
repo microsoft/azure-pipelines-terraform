@@ -4,7 +4,7 @@ import path = require('path');
 import os = require('os');
 import fs = require('fs');
 
-const uuidV4 = require('uuid/v4');
+import { v4 as uuidV4 } from 'uuid';
 const fetch = require('node-fetch');
 const HttpsProxyAgent = require('https-proxy-agent');
 
@@ -128,7 +128,7 @@ function getTerraformDownloadUrl(version: string): string {
             architecture = "amd64";
             break;
         
-        case "x32":
+        case "ia32":
             architecture = "386";
             break;
 
