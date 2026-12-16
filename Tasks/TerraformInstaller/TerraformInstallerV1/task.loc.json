@@ -35,6 +35,7 @@
     "Node24": {
       "target": "src/index.js"
     }
+
   },
   "outputVariables": [
     {
