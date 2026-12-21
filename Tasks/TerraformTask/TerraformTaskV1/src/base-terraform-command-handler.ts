@@ -5,7 +5,6 @@ import tasks = require('azure-pipelines-task-lib/task');
 import path = require('path');
 import { v4 as uuidV4 } from 'uuid';
 const fs = require('fs');
-const del = require('del');
 
 export abstract class BaseTerraformCommandHandler {
     providerName: string;
@@ -189,21 +188,15 @@ export abstract class BaseTerraformCommandHandler {
             // Delete all the files that are not needed any further
             if (tasks.exist(binaryPlanFilePath)) {
                 
-                (async () => {
-                    await del([binaryPlanFilePath]);
-                })();
+                tasks.rmRF(binaryPlanFilePath);
             }
 
             if (tasks.exist(tempFileForPlanOutput)) {
-                (async () => {
-                    await del([tempFileForPlanOutput]);
-                })();
+                tasks.rmRF(tempFileForPlanOutput);
             }
 
             if (tasks.exist(tempFileForJsonPlanOutput)) {
-                (async () => {
-                    await del([tempFileForJsonPlanOutput]);
-                })();
+                tasks.rmRF(tempFileForJsonPlanOutput);
             }
 
         } else {
@@ -279,9 +272,7 @@ export abstract class BaseTerraformCommandHandler {
 
         // Delete the temp file as it is not needed further
         if (tasks.exist(tempFileForJsonOutputVariables)) {
-            (async () => {
-                await del([tempFileForJsonOutputVariables]);
-            })();
+            tasks.rmRF(tempFileForJsonOutputVariables);
         }
     }
 
