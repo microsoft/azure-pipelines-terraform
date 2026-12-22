@@ -40,7 +40,7 @@ stages:
     steps:
     - task: NodeTool@0
       inputs:
-        versionSpec: '20.x'
+        versionSpec: '24.x'
     - template: build.yml@pipeline-templates
     - template: package.yml@pipeline-templates
       parameters:
